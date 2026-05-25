@@ -17,7 +17,7 @@
     {
       "name": "05.astro",
       "path": "oxbow/application/buttons/05.astro",
-      "content": "---\nexport const freeComponent = true;\nexport const description = \"Link button\";\nimport Button from \"@/components/fundations/buttons/Button.astro\";\n---\n\n<section class=\"flex items-center justify-center h-full p-12 bg-background\">\n  <!-- copy:start -->\n  <div class=\"flex flex-wrap items-center justify-center gap-3\">\n    <Button variant=\"link\" size=\"xs\">Link</Button>\n    <Button variant=\"link\" size=\"sm\">Link</Button>\n    <Button variant=\"link\" size=\"base\">Link</Button>\n    <Button variant=\"link\" size=\"md\">Link</Button>\n    <Button variant=\"link\" size=\"lg\">Link</Button>\n    <Button variant=\"link\" size=\"xl\">Link</Button>\n  </div>\n  <!-- copy:end -->\n</section>\n"
+      "content": "---\nexport const freeComponent = true;\nexport const description = \"Link button\";\nimport Button from \"@/components/foundations/buttons/Button.astro\";\n---\n\n<section class=\"flex items-center justify-center h-full p-12 bg-background\">\n  <!-- copy:start -->\n  <div class=\"flex flex-wrap items-center justify-center gap-3\">\n    <Button variant=\"link\" size=\"xs\">Link</Button>\n    <Button variant=\"link\" size=\"sm\">Link</Button>\n    <Button variant=\"link\" size=\"base\">Link</Button>\n    <Button variant=\"link\" size=\"md\">Link</Button>\n    <Button variant=\"link\" size=\"lg\">Link</Button>\n    <Button variant=\"link\" size=\"xl\">Link</Button>\n  </div>\n  <!-- copy:end -->\n</section>\n"
     }
   ],
   "dependencies": [],

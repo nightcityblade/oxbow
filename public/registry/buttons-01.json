@@ -17,7 +17,7 @@
     {
       "name": "01.astro",
       "path": "oxbow/application/buttons/01.astro",
-      "content": "---\nexport const freeComponent = true;\nexport const description = \"Default button\";\nimport Button from \"@/components/fundations/buttons/Button.astro\";\n---\n\n<section\n  class=\"flex flex-wrap items-center justify-center h-full gap-3 p-12 bg-background\"\n>\n  <!-- copy:start -->\n  <Button variant=\"default\" size=\"xs\">Default</Button>\n  <Button variant=\"default\" size=\"sm\">Default</Button>\n  <Button variant=\"default\" size=\"base\">Default</Button>\n  <Button variant=\"default\" size=\"md\">Default</Button>\n  <Button variant=\"default\" size=\"lg\">Default</Button>\n  <Button variant=\"default\" size=\"xl\">Default</Button>\n  <!-- copy:end -->\n</section>\n"
+      "content": "---\nexport const freeComponent = true;\nexport const description = \"Default button\";\nimport Button from \"@/components/foundations/buttons/Button.astro\";\n---\n\n<section\n  class=\"flex flex-wrap items-center justify-center h-full gap-3 p-12 bg-background\"\n>\n  <!-- copy:start -->\n  <Button variant=\"default\" size=\"xs\">Default</Button>\n  <Button variant=\"default\" size=\"sm\">Default</Button>\n  <Button variant=\"default\" size=\"base\">Default</Button>\n  <Button variant=\"default\" size=\"md\">Default</Button>\n  <Button variant=\"default\" size=\"lg\">Default</Button>\n  <Button variant=\"default\" size=\"xl\">Default</Button>\n  <!-- copy:end -->\n</section>\n"
     }
   ],
   "dependencies": [],
